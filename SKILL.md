@@ -1,16 +1,17 @@
 ---
 name: fourth-wall-demolition
-description: "Break the illusion of narrative by having characters acknowledge their constructed nature and negotiate with it"
+description: Break the illusion of narrative by having characters acknowledge their constructed nature and negotiate with it
 license: MIT
 metadata:
-  version: 1.0.0"1.0.0"
-  author: "Seth Black"
+  version: 1.0.4043
+  author: Seth Black
+repository: https://github.com/sethmblack/paks-skills
 keywords:
-  - meta
-  - fourth-wall
-  - self-aware
-  - comedy
-  - narrative
+- meta
+- fourth-wall
+- self-aware
+- comedy
+- narrative
 ---
 
 # Fourth-Wall Demolition
